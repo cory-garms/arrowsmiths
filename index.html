@@ -58,43 +58,43 @@
     /* Texas Icehouse Stamped-Metal & Neon Signboard Header */
     .hero {
       background:
-        linear-gradient(135deg, rgba(26, 33, 42, 0.96) 0%, rgba(17, 22, 29, 0.98) 100%);
+        radial-gradient(circle at 50% 25%, rgba(245, 158, 11, 0.14) 0%, transparent 55%),
+        linear-gradient(180deg, rgba(26, 33, 42, 0.96) 0%, rgba(15, 19, 25, 0.99) 100%);
       border: 2px solid var(--steel-border);
       border-top: 4px solid var(--shiner-gold);
       border-radius: 6px;
-      padding: 24px 30px;
+      padding: 32px 30px 26px;
       display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
+      flex-direction: column;
       align-items: center;
-      gap: 20px;
+      text-align: center;
+      gap: 16px;
       margin-bottom: 22px;
       box-shadow:
         0 14px 32px rgba(0, 0, 0, 0.55),
         inset 0 1px 0 rgba(255, 255, 255, 0.06);
       position: relative;
     }
-    .hero-left { display: flex; align-items: center; gap: 22px; }
     .team-logo-img {
-      width: 92px; height: 92px;
+      width: 190px; height: 190px;
       border-radius: 50%;
       object-fit: cover;
-      border: 2px solid var(--shiner-gold);
-      box-shadow: 0 0 18px rgba(245, 158, 11, 0.35), 0 6px 16px rgba(0, 0, 0, 0.65);
-      flex-shrink: 0;
+      border: 3px solid var(--shiner-gold);
+      box-shadow: 0 0 28px rgba(245, 158, 11, 0.38), 0 10px 26px rgba(0, 0, 0, 0.75);
+      display: block;
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
     .team-logo-img:hover {
-      transform: scale(1.06);
-      box-shadow: 0 0 24px rgba(251, 191, 36, 0.55), 0 8px 22px rgba(0, 0, 0, 0.75);
+      transform: scale(1.04);
+      box-shadow: 0 0 36px rgba(251, 191, 36, 0.6), 0 12px 30px rgba(0, 0, 0, 0.85);
     }
     .hero h1 {
       margin: 0;
       font-family: 'Barlow Condensed', sans-serif;
-      font-size: 34px;
+      font-size: 38px;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.07em;
       color: var(--chalk-white);
       text-shadow: 0 0 18px rgba(251, 191, 36, 0.22);
     }
@@ -103,12 +103,25 @@
     }
     .hero-sub {
       color: var(--chalk-muted);
-      font-size: 14px;
-      margin-top: 5px;
+      font-size: 14.5px;
+      margin-top: 6px;
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 10px;
       align-items: center;
+    }
+    .hero-stats-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      background: #11161d;
+      border: 1px solid var(--steel-border);
+      border-radius: 5px;
+      padding: 8px 18px;
+      margin-top: 2px;
     }
     .pill {
       display: inline-flex;
@@ -445,26 +458,25 @@
   <div class="container">
     <!-- Texas Icehouse Signboard Header -->
     <header class="hero">
-      <div class="hero-left">
-        <a href="Arrowsmiths_logo.jpeg" target="_blank" rel="noopener" title="View Full-Size Arrowsmiths Crest">
-          <img src="Arrowsmiths_logo.jpeg" alt="Arrowsmiths Medford-Malden Crest" class="team-logo-img" />
-        </a>
-        <div>
-          <h1>ARROWSMITHS <span class="neon-accent">DART CLUB</span></h1>
-          <div class="hero-sub">
-            <span><strong>Minute Man Dart League</strong></span>
-            <span>•</span>
-            <span><strong>Home Venue:</strong> Medford Elks (Medford, MA)</span>
-            <span class="pill amber">Fall 2025 Bos C3 Champions</span>
-            <span class="pill blue">2026 Division Bos B3</span>
-            <span class="pill green">Captain: Neil Mulcahy • Co-Capt: Steve Packard</span>
-          </div>
+      <a href="Arrowsmiths_logo.jpeg" target="_blank" rel="noopener" title="View Full-Size Arrowsmiths Crest">
+        <img src="Arrowsmiths_logo.jpeg" alt="Arrowsmiths Medford-Malden Crest" class="team-logo-img" />
+      </a>
+      <div>
+        <h1>ARROWSMITHS <span class="neon-accent">DART CLUB</span></h1>
+        <div class="hero-sub">
+          <span><strong>Minute Man Dart League</strong></span>
+          <span>•</span>
+          <span><strong>Home Venue:</strong> Medford Elks (Medford, MA)</span>
+          <span class="pill amber">Fall 2025 Bos C3 Champions</span>
+          <span class="pill blue">2026 Division Bos B3</span>
+          <span class="pill green">Captain: Neil Mulcahy • Co-Capt: Steve Packard</span>
         </div>
       </div>
-      <div style="text-align:right;">
-        <div style="font-family:'Barlow Condensed',sans-serif;font-size:13px;color:var(--chalk-muted);text-transform:uppercase;letter-spacing:0.08em;">4-Season Team Record (2025–2026)</div>
-        <div class="mono" style="font-size:18px;font-weight:700;color:var(--shiner-bright);margin-top:3px;">62 Matches • 1,207 Legs</div>
-        <div class="mono" style="font-size:12px;color:#4ade80;margin-top:2px;">Latest Season Ended: Dec 8, 2026</div>
+      <div class="hero-stats-bar">
+        <span style="font-family:'Barlow Condensed',sans-serif;font-size:13.5px;color:var(--chalk-muted);text-transform:uppercase;letter-spacing:0.08em;">4-Season Team Record (2025–2026):</span>
+        <span class="mono" style="font-size:15px;font-weight:700;color:var(--shiner-bright);">62 Matches • 1,207 Legs</span>
+        <span style="color:var(--steel-light);">|</span>
+        <span class="mono" style="font-size:12.5px;color:#4ade80;">Latest Season Ended: Dec 8, 2026</span>
       </div>
     </header>
 
