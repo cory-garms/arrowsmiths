@@ -1,9 +1,13 @@
 # Arrowsmiths Dart Club — MMDL Team & Player Analytics (2025–2026)
 
-Interactive web dashboard tracking team and individual player statistics from **DartConnect** for **Arrowsmiths** in the **Minute Man Dart League (MMDL)** across the 2025 and 2026 seasons (`Division Bos C3` to `Division Bos B3`).
+<p align="center">
+  <img src="Arrowsmiths_logo.jpeg" alt="Arrowsmiths Medford-Malden Crest" width="220" style="border-radius:50%;" />
+</p>
+
+Interactive web dashboard tracking team and individual player statistics from **DartConnect** for **Arrowsmiths** (Medford–Malden, MA Elks) in the **Minute Man Dart League (MMDL)** across the 2025 and 2026 seasons (`Division Bos C3` to `Division Bos B3`).
 
 ## Live Dashboard
-- **GitHub Pages:** [https://cory-garms.github.io/dartconnect/](https://cory-garms.github.io/dartconnect/)
+- **GitHub Pages:** [https://cory-garms.github.io/arrowsmiths/](https://cory-garms.github.io/arrowsmiths/)
 
 ## Features
 - **Team Overview & Standings (2025–2026):**

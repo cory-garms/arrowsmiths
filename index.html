@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Arrowsmiths — MMDL Team & Player Analytics (2025–2026)</title>
+  <link rel="icon" type="image/jpeg" href="Arrowsmiths_logo.jpeg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -73,32 +74,19 @@
         inset 0 1px 0 rgba(255, 255, 255, 0.06);
       position: relative;
     }
-    .hero-left { display: flex; align-items: center; gap: 20px; }
-    .icehouse-crest {
-      width: 62px; height: 62px;
-      border-radius: 8px;
-      background: #11161d;
-      border: 2px solid var(--neon-red);
-      box-shadow: 0 0 14px rgba(244, 63, 94, 0.35), inset 0 0 10px rgba(244, 63, 94, 0.2);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      font-family: 'Barlow Condensed', sans-serif;
-      font-weight: 800;
-      line-height: 1;
+    .hero-left { display: flex; align-items: center; gap: 22px; }
+    .team-logo-img {
+      width: 92px; height: 92px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--shiner-gold);
+      box-shadow: 0 0 18px rgba(245, 158, 11, 0.35), 0 6px 16px rgba(0, 0, 0, 0.65);
       flex-shrink: 0;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    .icehouse-crest .num {
-      font-size: 22px;
-      color: var(--chalk-white);
-      letter-spacing: 0.04em;
-    }
-    .icehouse-crest .sub {
-      font-size: 10px;
-      color: var(--neon-red);
-      letter-spacing: 0.14em;
-      margin-top: 2px;
+    .team-logo-img:hover {
+      transform: scale(1.06);
+      box-shadow: 0 0 24px rgba(251, 191, 36, 0.55), 0 8px 22px rgba(0, 0, 0, 0.75);
     }
     .hero h1 {
       margin: 0;
@@ -458,10 +446,9 @@
     <!-- Texas Icehouse Signboard Header -->
     <header class="hero">
       <div class="hero-left">
-        <div class="icehouse-crest">
-          <span class="num">501</span>
-          <span class="sub">MMDL</span>
-        </div>
+        <a href="Arrowsmiths_logo.jpeg" target="_blank" rel="noopener" title="View Full-Size Arrowsmiths Crest">
+          <img src="Arrowsmiths_logo.jpeg" alt="Arrowsmiths Medford-Malden Crest" class="team-logo-img" />
+        </a>
         <div>
           <h1>ARROWSMITHS <span class="neon-accent">DART CLUB</span></h1>
           <div class="hero-sub">
