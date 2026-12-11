@@ -121,12 +121,12 @@ Cory made a massive leap in performance between his debut season in Spring 2026 
 | **M6** | Tue Oct 13, 2026 | Home | Fire & Ice | Medford Elks | **W 9–3** | DNP | — | [Lineup](https://my.dartconnect.com/league/schedule/mmdl/24385/lineup/376897/match/10167859) |
 | **M7** | Tue Oct 20, 2026 | Away | La Cueva Bandidos | La Cueva Sports Bar | T 6–6 | 2/3 | **34.95** | [Recap](https://recap.dartconnect.com/history/report/match/6ad7fc02bd32629b2fbfcb19) |
 | **M8** | Tue Oct 27, 2026 | Away | Bandits | Red Men's Hall | **W 8–4** | 2/4 | **41.69** | [Recap](https://recap.dartconnect.com/history/report/match/6ae1380988a1b4d32616a040) |
-| **M9** | Tue Nov 3, 2026 | Home | Troublin' Doublin' | Medford Elks | **W 8–4** | 1/3 | **35.81** | [Recap](https://recap.dartconnect.com/history/report/match/6aea7f1aabb72121edbbb480) |
+| **M9** | Tue Nov 3, 2026 | Home | Troublin' Doublin' | Medford Elks | **W 8–4** | 0/3 | **37.81** | [Recap](https://recap.dartconnect.com/history/report/match/6aea7f1aabb72121edbbb480) |
 | **M10** | Tue Nov 10, 2026 | Away | Seriously Bro!!! | Malden Moose 3 | L 5–7 | DNP | — | [Lineup](https://my.dartconnect.com/league/schedule/mmdl/24385/lineup/376897/match/10167916) |
-| **M11** | Tue Nov 17, 2026 | Away | No Clowns Allowed | Red Men's Hall | L 5–7 | 2/4 | **42.83** | [Recap](https://recap.dartconnect.com/history/report/match/6afcf3048e2f00636dcaa06e) |
-| **M12** | Tue Nov 24, 2026 | Home | New Brown Jug | Medford Elks | L 5–7 | 1/4 | **43.58** | [Recap](https://recap.dartconnect.com/history/report/match/6b062e9c3ee4d2cd41db49d0) |
-| **M13** | Tue Dec 1, 2026 | Home | La Cueva Bandidos | Medford Elks | T 6–6 | 2/4 | **43.25** | [Recap](https://recap.dartconnect.com/history/report/match/6b0f6b55607ac872ee0f5307) |
-| **M14** | Tue Dec 8, 2026 | Away | Fire & Ice | Malden Moose 3 | T 6–6 | 2/4 | **32.58** | [Recap](https://recap.dartconnect.com/history/report/match/6b18a346607ac872ee179620) |
+| **M11** | Tue Nov 17, 2026 | Away | No Clowns Allowed | Red Men's Hall | L 5–7 | 2/4 | **41.52** (42.83 S501) | [Recap](https://recap.dartconnect.com/history/report/match/6afcf3048e2f00636dcaa06e) |
+| **M12** | Tue Nov 24, 2026 | Home | New Brown Jug | Medford Elks | L 5–7 | 1/4 | **43.08** (43.58 S501) | [Recap](https://recap.dartconnect.com/history/report/match/6b062e9c3ee4d2cd41db49d0) |
+| **M13** | Tue Dec 1, 2026 | Home | La Cueva Bandidos | Medford Elks | T 6–6 | 2/4 | **43.73** (43.25 S501) | [Recap](https://recap.dartconnect.com/history/report/match/6b0f6b55607ac872ee0f5307) |
+| **M14** | Tue Dec 8, 2026 | Away | Fire & Ice | Malden Moose 3 | T 6–6 | **3/4** | **32.81** (32.58 S501) | [Recap](https://recap.dartconnect.com/history/report/match/6b18a346607ac872ee179620) |
 
 ---
 
