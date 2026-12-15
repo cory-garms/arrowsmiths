@@ -24,3 +24,23 @@ Interactive web dashboard tracking team and individual player statistics from **
     - Complete Personal Match Log with direct links to official DartConnect Match Recaps
 - **Team Leaderboard & Player Comparison:**
   - Filterable and sortable team leaderboard across all 4 seasons and game formats, plus a side-by-side **Player Comparison** tool to compare any two teammates.
+- **[Season Honors](awards.html):**
+  - Format leaders (doubles 501, cricket, singles 501), scoring records, Spring → Fall improvement, and leg/set win percentages, in that order.
+  - A compact summary includes every Fall roster member, with Scott's Spring results labeled separately. All tied winners are included.
+  - Mobile layout, permanent player links, individual dashboard links, and print / save PDF support. Award content works without JavaScript.
+
+## Updating Season Honors
+
+The page is generated ahead of time and checked into the repository, so GitHub Pages needs no build service or runtime data requests.
+
+```sh
+python3 scripts/build_awards.py
+python3 scripts/build_awards.py --check
+python3 -m unittest discover -s tests
+```
+
+Statistics come from `dartconnect_data_2026.json`. Award selection, ranking, and section order are calculated in `scripts/build_awards.py`. Layout lives in `templates/awards.html`, with styles in `awards.css` and print behavior in `awards.js`. Rebuild after changing data, selection rules, or the template; this updates `awards.html` and the public, awards-only `awards_2026.json`.
+
+Tests verify format leaders, scoring ties, improvement eligibility, leg/set denominators, roster coverage, and section order. See [the awards plan](awards_plan_2026.md) for the selection criteria.
+
+To preview locally, run `python3 -m http.server 8000` and open `http://localhost:8000/awards.html`.

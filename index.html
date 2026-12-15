@@ -176,6 +176,8 @@
       border-color: var(--shiner-gold);
       box-shadow: 0 0 14px rgba(245, 158, 11, 0.25), inset 0 -2px 0 var(--shiner-gold);
     }
+    a.tab-btn { display: inline-flex; align-items: center; text-decoration: none; }
+    .tab-btn.honors-link { color: var(--shiner-bright); border-color: var(--cedar); }
     .tab-pane { display: none; }
     .tab-pane.active { display: block; animation: fadeIn 0.18s ease; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
@@ -486,6 +488,7 @@
       <button class="tab-btn" id="tab-btn-spotlight" onclick="switchTab('spotlight', this)">Player Progression</button>
       <button class="tab-btn" id="tab-btn-roster" onclick="switchTab('roster', this)">Team Leaderboard &amp; Compare</button>
       <button class="tab-btn" id="tab-btn-schedule" onclick="switchTab('schedule', this)">Fall 2026 Schedule</button>
+      <a class="tab-btn honors-link" href="awards.html">Season Honors</a>
     </nav>
 
     <!-- =====================================================================
@@ -885,7 +888,8 @@
       spring_2025: 'Spring 2025 (Division Bos C3)'
     };
 
-    let selectedPlayer = "Jason Noseworthy";
+    const requestedPlayer = new URLSearchParams(window.location.search).get('player');
+    let selectedPlayer = Object.hasOwn(DATA.players, requestedPlayer) ? requestedPlayer : "Jason Noseworthy";
     let teamTrajChart = null;
     let divStandingsChart = null;
     let playerProgChart = null;
@@ -1639,6 +1643,7 @@
       updateRosterView();
       initCompareSelectors();
       initFallScheduleView();
+      if (Object.hasOwn(DATA.players, requestedPlayer)) switchTab('spotlight');
     });
   </script>
 </body>

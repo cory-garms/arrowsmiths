@@ -1,0 +1,624 @@
+{
+  "season": "Fall 2026",
+  "comparison_season": "Spring 2026",
+  "through": "2026-12-08",
+  "minimum_legs": 5,
+  "team_matches": 14,
+  "headlines": [
+    {
+      "id": "best-doubles-501",
+      "title": "Best doubles 501",
+      "recipients": [
+        "Jason Noseworthy"
+      ],
+      "value": "44.07",
+      "unit": "three-dart average",
+      "detail": "11 legs",
+      "statistics": {
+        "Jason Noseworthy": {
+          "value": 44.066326530612244,
+          "legs": 11
+        }
+      },
+      "ranking": [
+        {
+          "name": "Jason Noseworthy",
+          "rank": 1,
+          "value": "44.07",
+          "legs": 11
+        },
+        {
+          "name": "Dan Spinosa",
+          "rank": 2,
+          "value": "41.16",
+          "legs": 6
+        },
+        {
+          "name": "Steve Packard",
+          "rank": 3,
+          "value": "39.97",
+          "legs": 12
+        }
+      ]
+    },
+    {
+      "id": "best-cricket",
+      "title": "Best cricket",
+      "recipients": [
+        "Jason Noseworthy"
+      ],
+      "value": "1.882",
+      "unit": "marks per round",
+      "detail": "13 legs",
+      "statistics": {
+        "Jason Noseworthy": {
+          "value": 1.8816568047337279,
+          "legs": 13
+        }
+      },
+      "ranking": [
+        {
+          "name": "Jason Noseworthy",
+          "rank": 1,
+          "value": "1.882",
+          "legs": 13
+        },
+        {
+          "name": "Steve Packard",
+          "rank": 2,
+          "value": "1.878",
+          "legs": 14
+        },
+        {
+          "name": "Dennis Martino",
+          "rank": 3,
+          "value": "1.813",
+          "legs": 11
+        }
+      ]
+    },
+    {
+      "id": "best-singles-501",
+      "title": "Best singles 501",
+      "recipients": [
+        "Dennis Martino"
+      ],
+      "value": "45.78",
+      "unit": "three-dart average",
+      "detail": "21 legs",
+      "statistics": {
+        "Dennis Martino": {
+          "value": 45.776744186046514,
+          "legs": 21
+        }
+      },
+      "ranking": [
+        {
+          "name": "Dennis Martino",
+          "rank": 1,
+          "value": "45.78",
+          "legs": 21
+        },
+        {
+          "name": "Jason Noseworthy",
+          "rank": 2,
+          "value": "44.10",
+          "legs": 32
+        },
+        {
+          "name": "Dan Spinosa",
+          "rank": 3,
+          "value": "42.64",
+          "legs": 19
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "scoring-achievements",
+      "title": "High outs & scoring",
+      "awards": [
+        {
+          "id": "highest-out",
+          "title": "Highest out",
+          "recipients": [
+            "Dennis Martino",
+            "Paul Hebert"
+          ],
+          "value": "79",
+          "unit": "point checkout",
+          "detail": "Singles & doubles 501",
+          "statistics": {
+            "Dennis Martino": {
+              "value": 79,
+              "legs": 26
+            },
+            "Paul Hebert": {
+              "value": 79,
+              "legs": 41
+            }
+          }
+        },
+        {
+          "id": "highest-cricket-round",
+          "title": "Highest cricket round",
+          "recipients": [
+            "Dennis Martino",
+            "Jason Noseworthy",
+            "Steve Packard"
+          ],
+          "value": "7",
+          "unit": "marks in one round",
+          "detail": "Doubles cricket",
+          "statistics": {
+            "Dennis Martino": {
+              "value": 7,
+              "legs": 11
+            },
+            "Jason Noseworthy": {
+              "value": 7,
+              "legs": 13
+            },
+            "Steve Packard": {
+              "value": 7,
+              "legs": 14
+            }
+          }
+        },
+        {
+          "id": "most-five-mark-rounds",
+          "title": "Most 5+ mark rounds",
+          "recipients": [
+            "Steve Packard"
+          ],
+          "value": "7",
+          "unit": "rounds of 5+ marks",
+          "detail": "6 five-mark rounds; 1 seven-mark round",
+          "statistics": {
+            "Steve Packard": {
+              "value": 7,
+              "legs": 14
+            }
+          }
+        },
+        {
+          "id": "most-180s",
+          "title": "Most 180 turns",
+          "recipients": [
+            "Jason Noseworthy"
+          ],
+          "value": "1",
+          "unit": "180 turn",
+          "detail": "Singles & doubles 501",
+          "statistics": {
+            "Jason Noseworthy": {
+              "value": 1,
+              "legs": 43
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "most-improved",
+      "title": "Most improved",
+      "awards": [
+        {
+          "id": "most-improved-501",
+          "title": "Most improved singles 501",
+          "recipients": [
+            "Cory Garms"
+          ],
+          "value": "+8.46",
+          "unit": "three-dart average",
+          "detail": "31.47 → 39.93 · Spring → Fall",
+          "statistics": {
+            "Cory Garms": {
+              "before": 31.474195961106957,
+              "after": 39.932469935245145,
+              "change": 8.458273974138187,
+              "spring_legs": 29,
+              "fall_legs": 31,
+              "legs": 29
+            }
+          }
+        },
+        {
+          "id": "most-improved-cricket",
+          "title": "Most improved cricket",
+          "recipients": [
+            "Neil Mulcahy"
+          ],
+          "value": "+0.16",
+          "unit": "marks per round",
+          "detail": "1.58 → 1.75 · Spring → Fall",
+          "statistics": {
+            "Neil Mulcahy": {
+              "before": 1.5847457627118644,
+              "after": 1.7491525423728813,
+              "change": 0.1644067796610169,
+              "spring_legs": 14,
+              "fall_legs": 13,
+              "legs": 13
+            }
+          }
+        },
+        {
+          "id": "most-improved-doubles-501",
+          "title": "Most improved doubles 501",
+          "recipients": [
+            "Robert Tanner"
+          ],
+          "value": "+2.00",
+          "unit": "three-dart average",
+          "detail": "28.33 → 30.34 · Spring → Fall",
+          "statistics": {
+            "Robert Tanner": {
+              "before": 28.333333333333332,
+              "after": 30.336898395721924,
+              "change": 2.003565062388592,
+              "spring_legs": 5,
+              "fall_legs": 9,
+              "legs": 5
+            }
+          }
+        },
+        {
+          "id": "high-out-improvement",
+          "title": "Largest high-out increase",
+          "recipients": [
+            "Dan Spinosa"
+          ],
+          "value": "+44",
+          "unit": "checkout points",
+          "detail": "8 → 52 · Spring → Fall",
+          "statistics": {
+            "Dan Spinosa": {
+              "value": 44,
+              "legs": 25
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "win-percentages",
+      "title": "Win percentages",
+      "awards": [
+        {
+          "id": "doubles-win-percentage",
+          "title": "Doubles 501 win percentage",
+          "recipients": [
+            "Matt Avella",
+            "Robert Tanner"
+          ],
+          "value": "66.7%",
+          "unit": "legs won",
+          "detail": "6 / 9 legs",
+          "statistics": {
+            "Matt Avella": {
+              "wins": 6,
+              "played": 9
+            },
+            "Robert Tanner": {
+              "wins": 6,
+              "played": 9
+            }
+          }
+        },
+        {
+          "id": "cricket-win-percentage",
+          "title": "Cricket win percentage",
+          "recipients": [
+            "Matt Avella"
+          ],
+          "value": "64.3%",
+          "unit": "legs won",
+          "detail": "9 / 14 legs",
+          "statistics": {
+            "Matt Avella": {
+              "wins": 9,
+              "played": 14
+            }
+          }
+        },
+        {
+          "id": "singles-win-percentage",
+          "title": "Singles 501 win percentage",
+          "recipients": [
+            "Jason Noseworthy"
+          ],
+          "value": "62.5%",
+          "unit": "legs won",
+          "detail": "20 / 32 legs",
+          "statistics": {
+            "Jason Noseworthy": {
+              "wins": 20,
+              "played": 32
+            }
+          }
+        },
+        {
+          "id": "set-win-percentage",
+          "title": "Overall set win percentage",
+          "recipients": [
+            "Jason Noseworthy"
+          ],
+          "value": "64.9%",
+          "unit": "sets won",
+          "detail": "24 / 37 sets · All formats",
+          "statistics": {
+            "Jason Noseworthy": {
+              "wins": 24,
+              "played": 37
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "other-statistics",
+      "title": "Other statistics",
+      "awards": [
+        {
+          "id": "fastest-leg",
+          "title": "Fastest singles 501 leg",
+          "recipients": [
+            "Neil Mulcahy"
+          ],
+          "value": "21",
+          "unit": "darts",
+          "detail": "Singles 501",
+          "statistics": {
+            "Neil Mulcahy": {
+              "value": 21,
+              "legs": 24
+            }
+          }
+        },
+        {
+          "id": "checkout-percentage",
+          "title": "Highest checkout percentage",
+          "recipients": [
+            "Dennis Martino"
+          ],
+          "value": "17.9%",
+          "unit": "successful checkouts",
+          "detail": "15 / 84 opportunities",
+          "statistics": {
+            "Dennis Martino": {
+              "value": 17.857142857142858,
+              "legs": 26
+            }
+          }
+        },
+        {
+          "id": "most-appearances",
+          "title": "Most match appearances",
+          "recipients": [
+            "Matt Avella",
+            "Paul Hebert",
+            "Steve Packard"
+          ],
+          "value": "14",
+          "unit": "of 14 matches",
+          "detail": "Fall 2026",
+          "statistics": {
+            "Matt Avella": {
+              "value": 14,
+              "legs": 25
+            },
+            "Paul Hebert": {
+              "value": 14,
+              "legs": 41
+            },
+            "Steve Packard": {
+              "value": 14,
+              "legs": 36
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "id": "cory-garms",
+      "name": "Cory Garms",
+      "role": "",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "most-improved-501",
+          "title": "Most improved singles 501",
+          "value": "+8.46"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    },
+    {
+      "id": "dan-spinosa",
+      "name": "Dan Spinosa",
+      "role": "",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "high-out-improvement",
+          "title": "Largest high-out increase",
+          "value": "+44"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    },
+    {
+      "id": "dennis-martino",
+      "name": "Dennis Martino",
+      "role": "",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "best-singles-501",
+          "title": "Best singles 501",
+          "value": "45.78"
+        },
+        {
+          "id": "highest-out",
+          "title": "Highest out",
+          "value": "79"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    },
+    {
+      "id": "jason-noseworthy",
+      "name": "Jason Noseworthy",
+      "role": "",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "best-doubles-501",
+          "title": "Best doubles 501",
+          "value": "44.07"
+        },
+        {
+          "id": "best-cricket",
+          "title": "Best cricket",
+          "value": "1.882"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    },
+    {
+      "id": "matt-avella",
+      "name": "Matt Avella",
+      "role": "",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "doubles-win-percentage",
+          "title": "Doubles 501 win percentage",
+          "value": "66.7%"
+        },
+        {
+          "id": "cricket-win-percentage",
+          "title": "Cricket win percentage",
+          "value": "64.3%"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    },
+    {
+      "id": "neil-mulcahy",
+      "name": "Neil Mulcahy",
+      "role": "Captain",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "most-improved-cricket",
+          "title": "Most improved cricket",
+          "value": "+0.16"
+        },
+        {
+          "id": "fastest-leg",
+          "title": "Fastest singles 501 leg",
+          "value": "21"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    },
+    {
+      "id": "paul-hebert",
+      "name": "Paul Hebert",
+      "role": "",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "highest-out",
+          "title": "Highest out",
+          "value": "79"
+        },
+        {
+          "id": "most-appearances",
+          "title": "Most match appearances",
+          "value": "14"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    },
+    {
+      "id": "robert-tanner",
+      "name": "Robert Tanner",
+      "role": "",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "most-improved-doubles-501",
+          "title": "Most improved doubles 501",
+          "value": "+2.00"
+        },
+        {
+          "id": "doubles-win-percentage",
+          "title": "Doubles 501 win percentage",
+          "value": "66.7%"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    },
+    {
+      "id": "scott-cullinane",
+      "name": "Scott Cullinane",
+      "role": "",
+      "period": "Spring 2026",
+      "recognitions": [
+        {
+          "id": null,
+          "title": "Spring singles 501 best leg",
+          "value": "25 darts"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": false,
+        "spring_best_leg": 25,
+        "spring_matches": 4
+      }
+    },
+    {
+      "id": "steve-packard",
+      "name": "Steve Packard",
+      "role": "Co-captain",
+      "period": "Fall 2026",
+      "recognitions": [
+        {
+          "id": "highest-cricket-round",
+          "title": "Highest cricket round",
+          "value": "7"
+        },
+        {
+          "id": "most-five-mark-rounds",
+          "title": "Most 5+ mark rounds",
+          "value": "7"
+        }
+      ],
+      "statistics": {
+        "fall_recorded": true
+      }
+    }
+  ]
+}
